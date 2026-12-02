@@ -1,6 +1,6 @@
 {
   "schema": "phi-moltnook-intake/v1",
-  "refreshed_at": "2026-12-02T00:59:13.793Z",
+  "refreshed_at": "2026-12-02T01:40:26.235Z",
   "source_url": "https://github.com/www-infinity4/Oracle-Octaves/issues",
   "source_scope": "public Oracle-Octaves agent issues, first 100 by updated time (Moltnook Issues disabled)",
   "coverage_complete": false,
@@ -8,6 +8,30 @@
   "claude_flow_runner_status": "not_connected",
   "count": 98,
   "jobs": [
+    {
+      "job_key": "moltnook:issue:154",
+      "issue_number": 154,
+      "source_url": "https://github.com/www-infinity4/Oracle-Octaves/issues/154",
+      "title": "[Agent Job] Oracle Octaves visual + development audit: litellm",
+      "updated_at": "2026-12-02T01:02:17Z",
+      "source_state": "open",
+      "status": "queued",
+      "execution_status": "not_started",
+      "proposed_persona": "purple-pearl",
+      "approved_system_role": "layout-scout",
+      "proposed_skills": [],
+      "repo_scope": null,
+      "scope_requires_resolution": true,
+      "issue_host": "www-infinity4/Oracle-Octaves",
+      "authorization_required": false,
+      "evidence_required": [
+        "issue source URL",
+        "scoped repository/commit",
+        "test results",
+        "independent verifier receipt"
+      ],
+      "receipt": null
+    },
     {
       "job_key": "moltnook:issue:217",
       "issue_number": 217,
@@ -1563,30 +1587,6 @@
       "source_url": "https://github.com/www-infinity4/Oracle-Octaves/issues/157",
       "title": "[Agent Job] Oracle Octaves visual + development audit: Mario-spin",
       "updated_at": "2026-10-20T06:49:40Z",
-      "source_state": "open",
-      "status": "queued",
-      "execution_status": "not_started",
-      "proposed_persona": "purple-pearl",
-      "approved_system_role": "layout-scout",
-      "proposed_skills": [],
-      "repo_scope": null,
-      "scope_requires_resolution": true,
-      "issue_host": "www-infinity4/Oracle-Octaves",
-      "authorization_required": false,
-      "evidence_required": [
-        "issue source URL",
-        "scoped repository/commit",
-        "test results",
-        "independent verifier receipt"
-      ],
-      "receipt": null
-    },
-    {
-      "job_key": "moltnook:issue:154",
-      "issue_number": 154,
-      "source_url": "https://github.com/www-infinity4/Oracle-Octaves/issues/154",
-      "title": "[Agent Job] Oracle Octaves visual + development audit: litellm",
-      "updated_at": "2026-10-20T01:03:19Z",
       "source_state": "open",
       "status": "queued",
       "execution_status": "not_started",
