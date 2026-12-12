@@ -1,18 +1,18 @@
 {
   "schema": "phi-moltnook-observer-runs/v1",
-  "generated_at": "2026-12-12T07:31:57.881Z",
-  "run_url": "https://github.com/www-infinity4/claude-flow/actions/runs/48947408424",
+  "generated_at": "2026-12-12T08:34:14.723Z",
+  "run_url": "https://github.com/www-infinity4/claude-flow/actions/runs/48952919987",
   "source": "GitHub API verified GET requests",
   "github_requests": 16,
   "jobs": [
     {
       "job_key": "moltnook:issue:154",
       "issue_url": "https://github.com/www-infinity4/Oracle-Octaves/issues/154",
-      "run_id": "48947408424",
-      "run_url": "https://github.com/www-infinity4/claude-flow/actions/runs/48947408424",
+      "run_id": "48952919987",
+      "run_url": "https://github.com/www-infinity4/claude-flow/actions/runs/48952919987",
       "executor": "phi-readonly-github-observer-v1",
       "model_execution": false,
-      "started_at": "2026-12-12T07:31:54.780Z",
+      "started_at": "2026-12-12T08:34:11.487Z",
       "status": "read_only_checked",
       "source_verification": "source_verified",
       "records": [
@@ -54,49 +54,48 @@
         "expected_sha": "56f4153339cee2003cc69081569f50d591469448",
         "observed_sha": "56f4153339cee2003cc69081569f50d591469448",
         "matched": true,
-        "checked_at": "2026-12-12T07:31:56.182Z"
+        "checked_at": "2026-12-12T08:34:12.986Z"
       },
       "next_action": "A scoped model/task executor can implement changes only after repo ownership and authorization are resolved.",
-      "finished_at": "2026-12-12T07:31:56.182Z"
+      "finished_at": "2026-12-12T08:34:12.986Z"
     },
     {
       "job_key": "moltnook:issue:217",
       "issue_url": "https://github.com/www-infinity4/Oracle-Octaves/issues/217",
-      "run_id": "48947408424",
-      "run_url": "https://github.com/www-infinity4/claude-flow/actions/runs/48947408424",
+      "run_id": "48952919987",
+      "run_url": "https://github.com/www-infinity4/claude-flow/actions/runs/48952919987",
       "executor": "phi-readonly-github-observer-v1",
       "model_execution": false,
-      "started_at": "2026-12-12T07:31:56.182Z",
-      "status": "read_only_checked",
-      "source_verification": "source_verified",
+      "started_at": "2026-12-12T08:34:12.986Z",
+      "status": "partial_source_check",
+      "source_verification": "needs_work",
       "records": [
         {
           "repo": "www-infinity4/Moltnook",
-          "revision": "ca2850c531d01512e847e7873b89c5cdf6d3617a",
+          "revision": "88afe58b96a237bb54433a3cbd9a2fb53b6dce2e",
           "observations": [
             {
               "path": "README.md",
               "sha": "08d8d91aec9e4232a383ce24939471ec699cf383",
               "ok": true,
-              "url": "https://github.com/www-infinity4/Moltnook/blob/ca2850c531d01512e847e7873b89c5cdf6d3617a/README.md"
+              "url": "https://github.com/www-infinity4/Moltnook/blob/88afe58b96a237bb54433a3cbd9a2fb53b6dce2e/README.md"
             },
             {
               "path": "AGENTS.md",
               "sha": "1e692e76ac24698c48c13001818b884d9c2f7c80",
               "ok": true,
-              "url": "https://github.com/www-infinity4/Moltnook/blob/ca2850c531d01512e847e7873b89c5cdf6d3617a/AGENTS.md"
+              "url": "https://github.com/www-infinity4/Moltnook/blob/88afe58b96a237bb54433a3cbd9a2fb53b6dce2e/AGENTS.md"
             },
             {
               "path": "agent-room.js",
-              "sha": "e774529c0d020cb7202ac20d3d93c8c036796761",
-              "ok": true,
-              "url": "https://github.com/www-infinity4/Moltnook/blob/ca2850c531d01512e847e7873b89c5cdf6d3617a/agent-room.js"
+              "ok": false,
+              "reason": "HTTP 404 for /repos/www-infinity4/Moltnook/contents/agent-room.js?ref=88afe58b96a237bb54433a3cbd9a2fb53b6dce2e"
             },
             {
               "path": "agents/roster.json",
               "sha": "76f89b80a60ebcf62f998c8b014d9af6264fc844",
               "ok": true,
-              "url": "https://github.com/www-infinity4/Moltnook/blob/ca2850c531d01512e847e7873b89c5cdf6d3617a/agents/roster.json"
+              "url": "https://github.com/www-infinity4/Moltnook/blob/88afe58b96a237bb54433a3cbd9a2fb53b6dce2e/agents/roster.json"
             }
           ]
         },
@@ -120,10 +119,10 @@
         "expected_sha": "08d8d91aec9e4232a383ce24939471ec699cf383",
         "observed_sha": "08d8d91aec9e4232a383ce24939471ec699cf383",
         "matched": true,
-        "checked_at": "2026-12-12T07:31:57.881Z"
+        "checked_at": "2026-12-12T08:34:14.723Z"
       },
       "next_action": "A scoped model/task executor can implement changes only after repo ownership and authorization are resolved.",
-      "finished_at": "2026-12-12T07:31:57.881Z"
+      "finished_at": "2026-12-12T08:34:14.723Z"
     }
   ]
 }
